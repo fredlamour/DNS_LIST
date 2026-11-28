@@ -1,10 +1,15 @@
 # allow-enfants-test : diagnostics Windows autorises pour les PC des enfants
 # Groupe Pi-hole : Enfants. Test du 17/11/2026 : les rapports d'utilisation Microsoft Family Safety
-# remontent-ils quand ces domaines ne sont plus bloques ? A verifier le lundi 23/11/2026.
-# Si sans effet : supprimer cette liste dans Pi-hole (et ce fichier).
+# remontent-ils quand ces domaines ne sont plus bloques ?
+# 28/11/2026 : test complete (self.events, mobile.events, v20.events, assets.activity etaient encore bloques
+# pour le groupe Enfants). A verifier le 30/11 ou le 01/12/2026. Si sans effet : supprimer cette liste dans Pi-hole (et ce fichier).
 watson.events.data.microsoft.com
 functional.events.data.microsoft.com
 v10.events.data.microsoft.com
 settings-win.data.microsoft.com
 continuum.dds.microsoft.com
 activity.windows.com
+self.events.data.microsoft.com
+mobile.events.data.microsoft.com
+v20.events.data.microsoft.com
+assets.activity.windows.com
