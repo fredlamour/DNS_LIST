@@ -41,6 +41,7 @@ s.click.aliexpress.com
 sa.api.intl.miui.com
 self.events.data.microsoft.com
 t.notif-colissimo-laposte.info
+vip-france-abonnements-prd.adlpartner.com
 www.awin1.com
 www.instagram.com
 www.ojrq.net
