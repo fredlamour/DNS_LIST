@@ -4,4 +4,4 @@ openapi.xg.qq.com
 www.baidu.com
 static.doubleclick.net
 cofidis.commander1.com
-wpad.fred24
+wpad.luigne
