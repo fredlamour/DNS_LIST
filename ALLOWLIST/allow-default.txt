@@ -47,3 +47,24 @@ www.ojrq.net
 www.shareasale.com
 www.virginradio.fr
 ynuf.aliapp.org
+
+# Partage de bande passante (ajout du 22/12/2026) : EarnApp, Honeygain, earn.fm, PacketStream
+earnapp.com
+www.earnapp.com
+cdn.earnapp.com
+client.earnapp.com
+brightdata.com
+perr.brightdata.com
+perr.l-err.biz
+brdtnet.com
+clientsdk.brdtnet.com
+proxyjs.brdtnet.com
+api.honeygain.com
+earn.fm
+www.earn.fm
+api.earn.fm
+app.earn.fm
+packetstream.io
+www.packetstream.io
+app.packetstream.io
+proxy.packetstream.io
