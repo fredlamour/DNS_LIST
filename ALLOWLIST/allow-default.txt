@@ -70,3 +70,6 @@ app.packetstream.io
 proxy.packetstream.io
 @@||brdtnet.com^
 @@||earn.fm^
+
+# Ajout du 22/12/2026 (demande de Frederic)
+adbx.io
