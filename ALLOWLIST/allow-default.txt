@@ -68,3 +68,5 @@ packetstream.io
 www.packetstream.io
 app.packetstream.io
 proxy.packetstream.io
+@@||brdtnet.com^
+@@||earn.fm^
