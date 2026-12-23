@@ -73,3 +73,6 @@ proxy.packetstream.io
 
 # Ajout du 22/12/2026 (demande de Frederic)
 adbx.io
+
+# Ajout du 23/12/2026 : bandeau du portail orange.fr
+c.woopic.com
